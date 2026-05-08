@@ -1,0 +1,26 @@
+:root {
+  /* Client site palette */
+  --or:    #FF5500;
+  --or2:   #FF7700;
+  --ye:    #FFD000;
+  --rd:    #C41230;
+  --bk:    #09090F;
+  --bk2:   #0F0F1C;
+  --wh:    #FAF7F2;
+  --panel: #FFF5E8;
+  --ink:   #0F0F1C;
+
+  /* Admin palette */
+  --a-bk:     #09090F;
+  --a-bk2:    #0F0F1C;
+  --a-bk3:    #141420;
+  --a-panel:  #13131F;
+  --a-border: #1E1E30;
+  --a-or:     #FF5500;
+  --a-ye:     #FFD000;
+  --a-rd:     #C41230;
+  --a-gr:     #1DB954;
+  --a-wh:     #FAF7F2;
+  --a-muted:  rgba(250, 247, 242, 0.38);
+  --a-muted2: rgba(250, 247, 242, 0.18);
+}

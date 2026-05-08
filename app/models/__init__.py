@@ -1,0 +1,10 @@
+from app.database import Base  # noqa: F401
+from app.models.user import User  # noqa: F401
+from app.models.venue import Venue  # noqa: F401
+from app.models.zone import Zone  # noqa: F401
+from app.models.event_category import EventCategory  # noqa: F401
+from app.models.event import Event  # noqa: F401
+from app.models.visitor import Visitor  # noqa: F401
+from app.models.booking import Booking  # noqa: F401
+from app.models.registration import Registration  # noqa: F401
+from app.models.visit import Visit  # noqa: F401

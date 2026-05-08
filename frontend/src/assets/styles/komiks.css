@@ -1,0 +1,127 @@
+/* ── Comic reusables ── */
+.bb { border: 3.5px solid var(--bk); }
+.hs { box-shadow: 5px 5px 0 var(--bk); }
+
+.caption {
+  display: inline-block;
+  background: var(--ye); color: var(--bk);
+  border: 2.5px solid var(--bk);
+  font-family: 'Oswald', sans-serif; font-weight: 700;
+  font-size: 0.6rem; letter-spacing: 2.5px; text-transform: uppercase;
+  padding: 0.2rem 0.8rem;
+}
+.caption.red   { background: var(--rd); color: var(--wh); }
+.caption.dark  { background: var(--bk); color: var(--wh); }
+.caption.or    { background: var(--or); color: var(--bk); }
+
+/* speech bubble */
+.bubble {
+  background: var(--wh); border: 3px solid var(--bk);
+  padding: 0.8rem 1.2rem; position: relative;
+  font-family: 'Bebas Neue', sans-serif; font-size: 1rem;
+  letter-spacing: 1px; color: var(--ink); line-height: 1.3;
+}
+.bubble::after {
+  content: ''; position: absolute; bottom: -18px; left: 24px;
+  width: 0; height: 0;
+  border-left: 10px solid transparent;
+  border-right: 5px solid transparent;
+  border-top: 18px solid var(--bk);
+}
+.bubble::before {
+  content: ''; position: absolute; bottom: -13px; left: 25px;
+  width: 0; height: 0; z-index: 1;
+  border-left: 9px solid transparent;
+  border-right: 4px solid transparent;
+  border-top: 15px solid var(--wh);
+}
+
+/* sfx inline */
+.sfx-inline {
+  font-family: 'Bebas Neue', sans-serif; font-size: 3.5rem;
+  color: var(--or); -webkit-text-stroke: 2px var(--bk);
+  letter-spacing: 3px; display: inline-block;
+  transform: rotate(-4deg);
+}
+
+/* comic panel pieces */
+.pc {
+  position: absolute; top: 0.7rem; left: 0.7rem;
+  background: var(--ye); color: var(--bk);
+  border: 2px solid var(--bk);
+  font-family: 'Oswald', sans-serif; font-weight: 700;
+  font-size: 0.55rem; letter-spacing: 2px; text-transform: uppercase;
+  padding: 0.15rem 0.6rem;
+}
+.pn {
+  position: absolute; bottom: -15px; right: 5px;
+  font-family: 'Bebas Neue', sans-serif; font-size: 5rem; line-height: 1;
+  color: rgba(0,0,0,0.07); user-select: none; pointer-events: none;
+}
+
+/* Starburst button */
+.btn-starburst { position: relative; cursor: pointer; display: inline-block; }
+.btn-starburst .btn-inner {
+  font-family: 'Bebas Neue', sans-serif; font-size: 1.2rem; letter-spacing: 3px;
+  padding: 0.9rem 2.8rem; display: block;
+  background: var(--or); color: var(--bk);
+  border: 3.5px solid var(--bk); box-shadow: 6px 6px 0 var(--bk);
+  transition: all 0.15s; position: relative; z-index: 1;
+}
+.btn-starburst:hover .btn-inner {
+  transform: translate(-3px, -3px);
+  box-shadow: 9px 9px 0 var(--bk);
+  background: var(--ye);
+}
+
+.btn-ghost2 {
+  font-family: 'Bebas Neue', sans-serif; font-size: 1.2rem; letter-spacing: 3px;
+  padding: 0.9rem 2.8rem;
+  background: transparent; color: var(--wh);
+  border: 3.5px solid var(--wh); cursor: pointer;
+  display: inline-block; box-shadow: 5px 5px 0 rgba(255,255,255,0.18);
+  transition: all 0.15s;
+}
+.btn-ghost2:hover { background: var(--wh); color: var(--bk); transform: translate(-3px,-3px); }
+
+/* Backgrounds */
+.bg-halftone::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 0;
+  background-image: radial-gradient(circle, rgba(255,85,0,0.07) 1.5px, transparent 1.5px);
+  background-size: 22px 22px;
+}
+.bg-speedlines::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 0;
+  background: repeating-conic-gradient(rgba(255,85,0,0.04) 0deg 1.2deg, transparent 1.2deg 5deg);
+}
+.bg-diagonal::before {
+  content: ''; position: absolute; inset: 0; pointer-events: none; z-index: 0;
+  background: repeating-linear-gradient(-45deg, transparent, transparent 22px, rgba(255,85,0,0.04) 22px, rgba(255,85,0,0.04) 24px);
+}
+
+/* Admin section header */
+.sec-header {
+  display: flex; align-items: flex-end; justify-content: space-between;
+  margin-bottom: 2rem; border-bottom: 3px solid var(--a-or); padding-bottom: 1rem;
+}
+.sec-title {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(2rem, 3vw, 3rem); color: var(--a-wh);
+  line-height: 1; text-shadow: 3px 3px 0 var(--a-or);
+}
+.sec-sub {
+  font-family: 'Oswald', sans-serif; font-size: 0.6rem;
+  letter-spacing: 3px; text-transform: uppercase;
+  color: var(--a-or); margin-bottom: 0.3rem;
+}
+
+/* Modals */
+@keyframes popIn {
+  from { transform: scale(0.5) rotate(-5deg); opacity: 0; }
+  to   { transform: scale(1) rotate(0); opacity: 1; }
+}
+
+@keyframes badgePulse {
+  0%, 100% { transform: rotate(10deg) scale(1); }
+  50%       { transform: rotate(10deg) scale(1.06); }
+}
